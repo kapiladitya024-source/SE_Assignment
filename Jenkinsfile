@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "svnsaisathvik/imt2023001"
+        DOCKER_IMAGE = "svnsaisathvik/imt2023052"
         TAG = "${env.BUILD_NUMBER}"
     }
 
@@ -13,7 +13,7 @@ pipeline {
                 checkout([$class: 'GitSCM',
                     branches: [[name: '*/main']],
                     userRemoteConfigs: [[
-                        url: 'https://github.com/svnsaisathvik/calculator-ci.git',
+                        url: 'https://github.com/kapiladitya024-source/SE_Assignment',
                         credentialsId: 'github-creds'
                     ]]
                 ])
